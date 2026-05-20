@@ -1,0 +1,142 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>환자 혈압 데이터 테이블</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f5f7fb; color: #1f2937; }
+    .wrap { max-width: 1000px; margin: 40px auto; padding: 24px; background: #fff; border-radius: 16px; box-shadow: 0 12px 30px rgba(15, 23, 42, 0.10); }
+    h1 { margin: 0 0 10px; }
+    .desc { margin: 0 0 20px; color: #64748b; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 20px 0 24px; }
+    .stat { padding: 14px 16px; border: 1px solid #e5e7eb; border-radius: 12px; background: #fafafa; }
+    .stat strong { display: block; font-size: 1.3rem; margin-top: 6px; }
+    table { width: 100%; border-collapse: collapse; overflow: hidden; border-radius: 12px; }
+    thead { background: #2563eb; color: #fff; }
+    th, td { padding: 12px 14px; border-bottom: 1px solid #e5e7eb; text-align: left; }
+    tbody tr:nth-child(even) { background: #f8fafc; }
+    tbody tr:hover { background: #eef4ff; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>환자 혈압 데이터 테이블</h1>
+    <p class="desc">결측치가 없는 정상 데이터만 표시합니다.</p>
+    <section class="stats">
+      <div class="stat">전체 데이터 수<strong>101</strong></div>
+      <div class="stat">제외된 데이터 수<strong>0</strong></div>
+      <div class="stat">정상 데이터 수<strong>101</strong></div>
+    </section>
+    <table>
+      <thead>
+        <tr><th>이름</th><th>나이</th><th>혈압</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>김민준</td><td>23</td><td>124</td></tr>
+        <tr><td>이서연</td><td>31</td><td>137</td></tr>
+        <tr><td>박지훈</td><td>45</td><td>129</td></tr>
+        <tr><td>최유진</td><td>28</td><td>121</td></tr>
+        <tr><td>정서준</td><td>52</td><td>140</td></tr>
+        <tr><td>강하늘</td><td>39</td><td>133</td></tr>
+        <tr><td>한지민</td><td>20</td><td>126</td></tr>
+        <tr><td>윤도현</td><td>34</td><td>130</td></tr>
+        <tr><td>조민서</td><td>47</td><td>138</td></tr>
+        <tr><td>임수빈</td><td>25</td><td>122</td></tr>
+        <tr><td>신우진</td><td>29</td><td>135</td></tr>
+        <tr><td>유나현</td><td>41</td><td>127</td></tr>
+        <tr><td>홍승우</td><td>36</td><td>132</td></tr>
+        <tr><td>문지우</td><td>50</td><td>139</td></tr>
+        <tr><td>배서현</td><td>22</td><td>125</td></tr>
+        <tr><td>송지호</td><td>44</td><td>136</td></tr>
+        <tr><td>오예린</td><td>27</td><td>123</td></tr>
+        <tr><td>서준호</td><td>33</td><td>131</td></tr>
+        <tr><td>백민정</td><td>48</td><td>128</td></tr>
+        <tr><td>권태현</td><td>21</td><td>120</td></tr>
+        <tr><td>허지안</td><td>38</td><td>134</td></tr>
+        <tr><td>장민규</td><td>54</td><td>137</td></tr>
+        <tr><td>남유진</td><td>26</td><td>129</td></tr>
+        <tr><td>노태양</td><td>40</td><td>132</td></tr>
+        <tr><td>신가은</td><td>30</td><td>124</td></tr>
+        <tr><td>전현우</td><td>46</td><td>138</td></tr>
+        <tr><td>하서윤</td><td>24</td><td>126</td></tr>
+        <tr><td>곽지훈</td><td>35</td><td>130</td></tr>
+        <tr><td>차민서</td><td>49</td><td>140</td></tr>
+        <tr><td>고승현</td><td>32</td><td>121</td></tr>
+        <tr><td>류지민</td><td>43</td><td>133</td></tr>
+        <tr><td>안도윤</td><td>55</td><td>127</td></tr>
+        <tr><td>손예은</td><td>20</td><td>135</td></tr>
+        <tr><td>황재민</td><td>37</td><td>122</td></tr>
+        <tr><td>배유진</td><td>28</td><td>136</td></tr>
+        <tr><td>문현서</td><td>51</td><td>128</td></tr>
+        <tr><td>심지후</td><td>23</td><td>139</td></tr>
+        <tr><td>유승민</td><td>42</td><td>125</td></tr>
+        <tr><td>나예진</td><td>27</td><td>131</td></tr>
+        <tr><td>곽민호</td><td>45</td><td>123</td></tr>
+        <tr><td>전서연</td><td>34</td><td>134</td></tr>
+        <tr><td>오지후</td><td>56</td><td>120</td></tr>
+        <tr><td>김하윤</td><td>29</td><td>137</td></tr>
+        <tr><td>이준서</td><td>31</td><td>126</td></tr>
+        <tr><td>박서아</td><td>47</td><td>132</td></tr>
+        <tr><td>최민규</td><td>25</td><td>124</td></tr>
+        <tr><td>정유나</td><td>52</td><td>138</td></tr>
+        <tr><td>강지우</td><td>39</td><td>130</td></tr>
+        <tr><td>한승현</td><td>22</td><td>127</td></tr>
+        <tr><td>윤가은</td><td>44</td><td>133</td></tr>
+        <tr><td>조현서</td><td>33</td><td>121</td></tr>
+        <tr><td>임도윤</td><td>50</td><td>136</td></tr>
+        <tr><td>신서윤</td><td>26</td><td>129</td></tr>
+        <tr><td>유민재</td><td>41</td><td>135</td></tr>
+        <tr><td>홍지안</td><td>30</td><td>122</td></tr>
+        <tr><td>문승우</td><td>48</td><td>140</td></tr>
+        <tr><td>배하늘</td><td>21</td><td>125</td></tr>
+        <tr><td>송지민</td><td>36</td><td>128</td></tr>
+        <tr><td>오태현</td><td>53</td><td>134</td></tr>
+        <tr><td>서유진</td><td>24</td><td>137</td></tr>
+        <tr><td>백지호</td><td>40</td><td>123</td></tr>
+        <tr><td>권서현</td><td>28</td><td>131</td></tr>
+        <tr><td>허민준</td><td>46</td><td>126</td></tr>
+        <tr><td>장수빈</td><td>35</td><td>139</td></tr>
+        <tr><td>남도현</td><td>55</td><td>120</td></tr>
+        <tr><td>노예린</td><td>32</td><td>132</td></tr>
+        <tr><td>신지훈</td><td>43</td><td>124</td></tr>
+        <tr><td>전민서</td><td>20</td><td>138</td></tr>
+        <tr><td>하윤서</td><td>37</td><td>127</td></tr>
+        <tr><td>곽승우</td><td>27</td><td>133</td></tr>
+        <tr><td>차서준</td><td>51</td><td>121</td></tr>
+        <tr><td>고유진</td><td>23</td><td>136</td></tr>
+        <tr><td>류민호</td><td>42</td><td>129</td></tr>
+        <tr><td>안서연</td><td>29</td><td>135</td></tr>
+        <tr><td>손지후</td><td>47</td><td>122</td></tr>
+        <tr><td>황민규</td><td>34</td><td>140</td></tr>
+        <tr><td>배현서</td><td>56</td><td>125</td></tr>
+        <tr><td>문유나</td><td>31</td><td>128</td></tr>
+        <tr><td>심재민</td><td>45</td><td>134</td></tr>
+        <tr><td>유서윤</td><td>25</td><td>130</td></tr>
+        <tr><td>나현우</td><td>52</td><td>137</td></tr>
+        <tr><td>곽예진</td><td>38</td><td>123</td></tr>
+        <tr><td>전지후</td><td>22</td><td>131</td></tr>
+        <tr><td>오민서</td><td>44</td><td>126</td></tr>
+        <tr><td>김태윤</td><td>33</td><td>139</td></tr>
+        <tr><td>이서아</td><td>49</td><td>120</td></tr>
+        <tr><td>박준호</td><td>26</td><td>132</td></tr>
+        <tr><td>최수빈</td><td>41</td><td>124</td></tr>
+        <tr><td>정하늘</td><td>30</td><td>138</td></tr>
+        <tr><td>강민재</td><td>48</td><td>127</td></tr>
+        <tr><td>한유진</td><td>21</td><td>133</td></tr>
+        <tr><td>윤서준</td><td>39</td><td>121</td></tr>
+        <tr><td>조하윤</td><td>54</td><td>136</td></tr>
+        <tr><td>임민지</td><td>28</td><td>129</td></tr>
+        <tr><td>신태현</td><td>46</td><td>135</td></tr>
+        <tr><td>유지호</td><td>35</td><td>122</td></tr>
+        <tr><td>홍서연</td><td>50</td><td>140</td></tr>
+        <tr><td>문지훈</td><td>24</td><td>125</td></tr>
+        <tr><td>배민서</td><td>43</td><td>128</td></tr>
+        <tr><td>송서윤</td><td>32</td><td>134</td></tr>
+        <tr><td>오준영</td><td>55</td><td>130</td></tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

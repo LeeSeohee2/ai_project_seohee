@@ -1,0 +1,129 @@
+/* 모든 요소의 크기 계산을 더 예측하기 쉽게 만듭니다. */
+* {
+  box-sizing: border-box;
+}
+
+/* 페이지 전체의 기본 배경과 가운데 정렬을 설정합니다. */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #eef4ff 0%, #f7fbff 100%);
+  color: #1f2937;
+}
+
+/* 실습 화면 전체를 감싸는 카드 스타일입니다. */
+.container {
+  width: min(100% - 32px, 560px);
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 40px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.12);
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 2rem;
+}
+
+.description {
+  margin: 0;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 24px 0;
+}
+
+.guide {
+  margin: 0 0 16px;
+  color: #334155;
+  line-height: 1.6;
+}
+
+.input-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: #334155;
+}
+
+.name-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.name-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+}
+
+.start-button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.start-button:hover {
+  background: #1d4ed8;
+}
+
+.start-button:active {
+  transform: translateY(1px);
+}
+
+/* 메시지가 표시되는 영역입니다. */
+.message-area {
+  margin-top: 20px;
+  min-height: 52px;
+}
+
+/* 성공/경고 메시지 박스의 공통 스타일입니다. */
+.message {
+  padding: 14px 16px;
+  border-radius: 10px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.success {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+}
+
+.warning {
+  background: #fef9c3;
+  color: #854d0e;
+  border: 1px solid #fde68a;
+}
+
+/* 작은 화면에서도 보기 편하도록 조정합니다. */
+@media (max-width: 480px) {
+  .container {
+    padding: 28px 20px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}
